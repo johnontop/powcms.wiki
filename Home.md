@@ -10,6 +10,9 @@ https://powcms.000webhostapp.com/
 **Create different POWCMS versions**  
 From within POWCMS it is possible to create other version with some BAT files.
 
+**POWCMS**  
+This is what you download from GitHub. The full development version with help and demo pages.
+
 **POW Full**  
 Run the BAT file CreateFullDist.bat to make a copy of POWCMS but without all demo and help files.
 This version can run from a USB stick anywhere.
