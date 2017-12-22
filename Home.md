@@ -23,4 +23,4 @@ Web Server and PHP files are included, but with SQLite disabled and a CDN versio
 Delete the PHP files and you will get a POW Mini stripped version, the POW Micro version.
 
 **POW Micro**  
-Delete the PHP and Sysinfo folder in POW Mini and you will get a POW Micro version. This zipped version will be just 800kB in size. Fully functional with a web server to view web pages both offline and on an online server. Perfect for online distribution via a file share.
+Delete the PHP and Sysinfo folder in POW Mini and you will get a POW Micro version. This zipped version will be just 800kB in size. Fully functional with a web server to view web pages both offline and on an online server. Perfect for online distribution of your pages via a file share. Hopefully this version will also run on Apple OSX in the future with the help of a bash script.
