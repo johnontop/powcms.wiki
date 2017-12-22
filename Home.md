@@ -12,10 +12,11 @@ From within POWCMS it is possible to create other version with some BAT files.
 
 **POW Full**  
 Run the BAT file CreateFullDist.bat to make a copy of POWCMS but without all demo and help files.
+This version can run from a USB stick anywhere.
 
 **POW Mini**  
-Run the BAT file CreateMiniDist.bat to make a copy of POWCMS with a CDN version and without all demo and help files.
+Run the BAT file CreateMiniDist.bat to make a copy of POWCMS with a online CDN version and without all demo and help files. This version is perfect as a version with editable pages and online distribution.
 Web Server and PHP files are included. Delete the PHP files and you get a POW Mini stripped version
 
-**POW Mini stripped**  
-Delete the PHP and Sysinfo folder and this zipped version will be just 800kB in size. Fully functional web pages both offline and on an online server.
+**POW Micro**  
+Delete the PHP and Sysinfo folder in POW Mini and you will get a POW Micro version. This zipped version will be just 800kB in size. Fully functional to view web pages both offline and on an online server. Perfect for online distribution via a file share.
