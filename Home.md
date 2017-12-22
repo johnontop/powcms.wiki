@@ -7,7 +7,7 @@ Have a look at the Demo page of the zip here (all folders are uploaded)
 
 https://powcms.000webhostapp.com/
 
-**Create different POWCMS versions**  
+**Create different POWCMS versions for distribution**  
 From within POWCMS it is possible to create other version with the help of some BAT files.
 
 **POWCMS**  
