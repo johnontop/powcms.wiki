@@ -15,7 +15,7 @@ This is what you download from GitHub. The latest, full development version with
 
 **POW Full**  
 Run the BAT file CreateFullDist.bat to make a copy of POWCMS but without all demo and help files.
-This version can be run from aa USB stick anywhere.
+This version can be run from an USB stick offline and anywhere.
 
 **POW Mini**  
 Run the BAT file CreateMiniDist.bat to make a copy of POWCMS with a online CDN version and without all demo and help files. This version is perfect as a version with editable pages and online distribution.
