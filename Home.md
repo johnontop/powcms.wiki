@@ -7,7 +7,6 @@ Have a look at the Demo page of the zip here (all folders are uploaded)
 https://powcms.000webhostapp.com/
 
 **POW CMS Structure**
-
 POW CMS is responsive and will work on mobiles, tablets and on PC monitors. POW CMS is like a Lego of folders with pages. When you create a page, a new folder is created where the page text and the definition file index.vars.js will reside. You can move around folders with pages or modules and create an new structure. When you click on "System Update" all folders will be scanned and a new "Side Menu" will be built. The side menu will show folder levels. The "Site Map" module scans all folders and build the site map view in real time. The Site Map will show an infinite folder structure of edited pages.
 
 **Create different POW CMS versions for distribution**  
