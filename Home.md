@@ -29,4 +29,5 @@ Delete the PHP and Sysinfo folder in POW Mini and you will get a POW Micro versi
 **POW Options Module - distribute content**  
 The Options Module will download and install available options from GitHubs optional folder. Files to be downloaded and installed are specified in the file "options_vars.php". Since there is a limit of 25Mb for a zip file, modules and demo pages will be moved to GitHub. You can install the demos when you have downloaded powcms. You should be able to distribute you own content, by renaming the options folder and modify parameters in "options_vars.php"
 
-**POW Options ZIP file to distribute content**  
+**POW Options - Create a ZIP file for distribution of content**  
+In the sysinfo folder, you can find a bat file, CreateZipFile.bat that will zip the whole folder structure wit all folders. This zip can be uploaded to an options folder for direct download and installation with the Options Module, if the zip name is included in the "options_vars.php" file.
